@@ -78,6 +78,8 @@ public class SpringAiApplication implements CommandLineRunner {
 
 
                 case 3 :
+                    pDTO = new NoticeDTO();
+
                     System.out.print("수정할 글번호를 입력하세요. ");
                     pDTO.setNoticeSeq(sc.nextInt());
                     System.out.print("공지사항 제목을 입력하세요. ");
@@ -100,6 +102,8 @@ public class SpringAiApplication implements CommandLineRunner {
                     break;
 
                 case 4 :
+                    pDTO = new NoticeDTO();
+
                     System.out.print("삭제할 글번호를 입력하세요. ");
                     pDTO.setNoticeSeq(sc.nextInt());
 
